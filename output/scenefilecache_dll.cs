@@ -1,0 +1,10 @@
+// Generated using https://github.com/a2x/cs2-dumper
+// 2025-10-30 00:34:34.216890600 UTC
+
+namespace CS2Dumper.Schemas {
+    // Module: scenefilecache.dll
+    // Class count: 0
+    // Enum count: 1
+    public static class ScenefilecacheDll {
+    }
+}
